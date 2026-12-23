@@ -60,8 +60,6 @@
 
 <p align="center"><img src="./assets/builds.svg" width="100%" alt="Builds &amp; repos"/></p>
 
-<p align="center"><a href="https://github.com/dhruvarajnikkam/Med-Secure-Verify"><img src="./assets/build-med-secure-verify.svg" width="49%" alt="Med Secure Verify"/></a></p>
-
 <a id="tested"></a>
 
 <p align="center"><img src="./assets/tested.svg" width="100%" alt="Tested in the rooms that matter"/></p>
