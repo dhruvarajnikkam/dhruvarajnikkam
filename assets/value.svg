@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1129" viewBox="0 0 1200 1129" role="img" aria-label="What I bring to a team">
+<title>What I bring to a team</title>
+<defs><clipPath id="pg"><rect width="100%" height="100%" rx="24"/></clipPath><filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2" result="b"/><feComponentTransfer in="b" result="c"><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3A1FA8" flood-opacity=".13"/></filter><filter id="cshadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#6A3DF5" flood-opacity=".35"/></filter><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D3CAF4"/></pattern><linearGradient id="neon" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#00A6D6"/><stop offset=".35" stop-color="#6A3DF5"/><stop offset=".7" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00A6D6"/><stop offset=".4" stop-color="#6A3DF5"/><stop offset=".75" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/><animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient><linearGradient id="ng" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".55" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="ngA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".35" stop-color="#FF2D87"/><stop offset=".7" stop-color="#FF8A00"/><stop offset="1" stop-color="#00A6D6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;700 0" dur="7s" repeatCount="indefinite"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5" stop-opacity="0"/><stop offset=".5" stop-color="#FF2D87"/><stop offset="1" stop-color="#6A3DF5" stop-opacity="0"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".72"/></linearGradient></defs>
+<style>
+.serif{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.display{font-family:Inter,'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinf{transform-box:view-box;animation:spinf 9s linear infinite}
+@keyframes spinf{to{transform:rotate(360deg)}}
+.spinr{transform-box:view-box;animation:spinr 14s linear infinite}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.flow{animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.drawp{stroke-dasharray:100;animation:drawp 1.8s ease both}
+@keyframes drawp{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.sway{animation:bob 7s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.glow{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.35}}
+.flick{animation:flick 7s linear infinite}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.35}92%{opacity:1}94%{opacity:.6}95%{opacity:1}}
+.scan{animation:scan 6s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes scan{from{transform:translateX(-200px)}to{transform:translateX(1250px)}}
+.sweep{animation:sweep 3.6s ease-in infinite}
+@keyframes sweep{from{transform:translateY(0);opacity:.9}to{transform:translateY(var(--d,60px));opacity:0}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.eye{transform-box:fill-box;transform-origin:center;animation:eye 4.6s infinite}@keyframes eye{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.d1{animation:d1 16s ease-in-out infinite alternate}@keyframes d1{to{transform:translate(90px,60px)}}
+.d2{animation:d2 20s ease-in-out infinite alternate}@keyframes d2{to{transform:translate(-110px,50px)}}
+.d3{animation:d3 13s ease-in-out infinite alternate}@keyframes d3{to{transform:translate(70px,-80px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#pg)">
+<rect width="1200" height="1129" fill="#F7F5FF"/><g filter="url(#blur)" opacity="0.32"><g class="d1"><circle cx="1104" cy="20" r="230" fill="#6A3DF5"/></g><g class="d2"><circle cx="840" cy="-60" r="170" fill="#FF2D87"/></g><g class="d3"><circle cx="60" cy="1149" r="230" fill="#00A6D6"/></g><g class="d2"><circle cx="420" cy="1209" r="150" fill="#FF8A00"/></g></g><rect width="1200" height="1129" fill="url(#grid)" opacity=".55"/>
+<g class="rise">
+<rect x="54" y="38" width="204.1" height="31.25" rx="15.625" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.4"/><circle class="glow" cx="72" cy="53.625" r="4" fill="#6A3DF5"/><text x="84" y="58.125" class="mono" font-size="12.5" fill="#6A3DF5" font-weight="700" letter-spacing="1.8">01 — WHAT I BRING</text>
+<text x="54" y="116" class="display" font-size="44" fill="#0E1030" font-weight="800" letter-spacing="-1.5">What I bring to a team</text>
+<text x="56" y="150" class="sans" font-size="18" fill="#575C7E">Domains I operate in, and the outcomes you can hand me.</text>
+</g>
+<g transform="translate(1040 200) scale(0.95)"><g class="bob"><ellipse cx="0" cy="2" rx="62" ry="7" fill="#0E1030" opacity=".12"/><path d="M-46 -58 Q-60 -30 -55 -6" fill="none" stroke="#3B4166" stroke-width="17" stroke-linecap="round"/><path d="M-58 0 C-58 -48 -42 -76 0 -78 C42 -76 58 -48 58 0 Z" fill="#3B4166"/><path d="M-16 -76 Q0 -66 16 -76 L16 0 L-16 0 Z" fill="#17192C"/><path d="M-16 -76 L-6 -36 M16 -76 L6 -36" stroke="#2A2F52" stroke-width="3" stroke-linecap="round"/><path d="M-10 -98 h20 v20 q-10 8 -20 0z" fill="#B9785A"/><circle cx="-30" cy="-122" r="6.5" fill="#B9785A"/><circle cx="30" cy="-122" r="6.5" fill="#B9785A"/><ellipse cx="0" cy="-124" rx="30" ry="33" fill="#B9785A"/><path d="M-31 -118 C-37 -150 -18 -166 4 -164 C26 -163 37 -146 31 -118 C28 -134 20 -141 8 -142 C-4 -151 -22 -142 -31 -118Z" fill="#1C1B2E"/><path d="M-6 -160 C4 -176 26 -170 22 -154 C16 -162 6 -162 -6 -160Z" fill="#1C1B2E"/><path d="M-17 -134 q6 -4 12 -1 M5 -135 q6 -3 12 1" stroke="#1C1B2E" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse class="eye" cx="-11" cy="-124" rx="3.2" ry="4.2" fill="#1C1B2E"/><ellipse class="eye" cx="11" cy="-124" rx="3.2" ry="4.2" fill="#1C1B2E"/><circle cx="-19" cy="-112" r="5" fill="#FF2D87" opacity=".25"/><circle cx="19" cy="-112" r="5" fill="#FF2D87" opacity=".25"/><path d="M-10 -108 Q0 -99 10 -108" stroke="#1C1B2E" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M44 -60 Q64 -74 72 -98" fill="none" stroke="#3B4166" stroke-width="17" stroke-linecap="round"/><g><animateTransform attributeName="transform" type="rotate" values="-14 72 -98;16 72 -98;-14 72 -98" dur="1.4s" repeatCount="indefinite"/><path d="M72 -98 L70 -132" stroke="#B9785A" stroke-width="13" stroke-linecap="round"/><circle cx="70" cy="-140" r="11" fill="#B9785A"/><path d="M62 -147 l-3 -7 M68 -150 l-1 -8 M74 -150 l1 -8 M79 -146 l4 -6" stroke="#B9785A" stroke-width="4" stroke-linecap="round"/></g></g></g>
+<g class="pop" style="animation-delay:.8s"><rect x="815.6" y="52" width="176.4" height="39" rx="19.5" fill="#FFFFFF" stroke="url(#edge)" stroke-width="1.6" filter="url(#shadow)"/><path d="M990 69.55 l14 8 l-14 4z" fill="#FFFFFF"/><text x="833.6" y="76.9" class="sans" font-size="15" fill="#0E1030" font-weight="700">Hi, I'm Dhruvaraj!</text></g>
+<g class="rise" style="animation-delay:0.10s">
+<rect x="48" y="214" width="264" height="397" rx="22" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect x="70" y="214" width="44" height="4" rx="2" fill="#6A3DF5"/>
+<circle cx="95" cy="262" r="25" fill="#6A3DF5" fill-opacity=".1"/>
+<g transform="translate(95 281) scale(0.62)"><g class="sway" style="animation-delay:-0.0s" filter="url(#glow)"><rect x="-21" y="-22" width="10" height="12" rx="2" fill="#6A3DF5" fill-opacity="0.12" stroke="#6A3DF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="-7" y="-30" width="10" height="20" rx="2" fill="#6A3DF5" fill-opacity="0.22" stroke="#6A3DF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="-40" width="10" height="30" rx="2" fill="#6A3DF5" fill-opacity="0.32" stroke="#6A3DF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-24 -36L-8 -44L2 -40L20 -58M12 -58H20V-50" fill="none" stroke="#6A3DF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="70" y="318" class="display" font-size="21" fill="#0E1030" font-weight="800"><tspan x="70" dy="0">Venture Strategy</tspan></text>
+<rect x="70" y="343" width="3" height="16" rx="1.5" fill="#6A3DF5"/><text x="84" y="356" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="84" dy="0">0→1 venture design</tspan></text><path d="M70 372H290" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="70" y="381" width="3" height="16" rx="1.5" fill="#6A3DF5"/><text x="84" y="394" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="84" dy="0">Go-to-market architecture</tspan></text><path d="M70 410H290" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="70" y="419" width="3" height="34" rx="1.5" fill="#6A3DF5"/><text x="84" y="432" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="84" dy="0">Business models &amp; unit</tspan><tspan x="84" dy="18">economics</tspan></text><path d="M70 466H290" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="70" y="475" width="3" height="16" rx="1.5" fill="#6A3DF5"/><text x="84" y="488" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="84" dy="0">Capital &amp; investor narrative</tspan></text>
+<path d="M70 567H290" stroke="#6A3DF5" stroke-dasharray="2 4"/>
+<text x="70" y="589" class="sans" font-size="13" fill="#6A3DF5" font-weight="800">✓</text>
+<text x="88" y="589" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="88" dy="0">Founders Fellow, 23 Ventures</tspan></text>
+</g>
+<g class="rise" style="animation-delay:0.22s">
+<rect x="328" y="214" width="264" height="397" rx="22" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect x="350" y="214" width="44" height="4" rx="2" fill="#FF2D87"/>
+<circle cx="375" cy="262" r="25" fill="#FF2D87" fill-opacity=".1"/>
+<g transform="translate(375 281) scale(0.62)"><g class="sway" style="animation-delay:-1.0s" filter="url(#glow)"><circle cx="0" cy="-32" r="5" fill="#FF2D87"/><path class="glow" style="animation-delay:0.0s" d="M-8.4 -40.4 A12 12 0 0 0 -8.4 -23.6 M8.4 -40.4 A12 12 0 0 1 8.4 -23.6" fill="none" stroke="#FF2D87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="glow" style="animation-delay:0.3s" d="M-14.7 -46.7 A21 21 0 0 0 -14.7 -17.3 M14.7 -46.7 A21 21 0 0 1 14.7 -17.3" fill="none" stroke="#FF2D87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="glow" style="animation-delay:0.6s" d="M-21 -53 A30 30 0 0 0 -21 -11 M21 -53 A30 30 0 0 1 21 -11" fill="none" stroke="#FF2D87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="350" y="318" class="display" font-size="21" fill="#0E1030" font-weight="800"><tspan x="350" dy="0">Narrative &amp;</tspan><tspan x="350" dy="25">Influence</tspan></text>
+<rect x="350" y="368" width="3" height="16" rx="1.5" fill="#FF2D87"/><text x="364" y="381" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="364" dy="0">Narrative strategy</tspan></text><path d="M350 397H570" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="350" y="406" width="3" height="34" rx="1.5" fill="#FF2D87"/><text x="364" y="419" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="364" dy="0">Executive &amp; investor</tspan><tspan x="364" dy="18">storytelling</tspan></text><path d="M350 453H570" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="350" y="462" width="3" height="16" rx="1.5" fill="#FF2D87"/><text x="364" y="475" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="364" dy="0">Audience &amp; attention growth</tspan></text><path d="M350 491H570" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="350" y="500" width="3" height="16" rx="1.5" fill="#FF2D87"/><text x="364" y="513" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="364" dy="0">Brand positioning</tspan></text>
+<path d="M350 550H570" stroke="#FF2D87" stroke-dasharray="2 4"/>
+<text x="350" y="572" class="sans" font-size="13" fill="#FF2D87" font-weight="800">✓</text>
+<text x="368" y="572" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="368" dy="0">Pitched to government</tspan><tspan x="368" dy="17">officials, CXOs and VCs</tspan></text>
+</g>
+<g class="rise" style="animation-delay:0.34s">
+<rect x="608" y="214" width="264" height="397" rx="22" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect x="630" y="214" width="44" height="4" rx="2" fill="#00A6D6"/>
+<circle cx="655" cy="262" r="25" fill="#00A6D6" fill-opacity=".1"/>
+<g transform="translate(655 281) scale(0.62)"><g class="sway" style="animation-delay:-2.0s" filter="url(#glow)"><rect x="-17" y="-49" width="34" height="34" rx="5" fill="#00A6D6" fill-opacity=".1" stroke="#00A6D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect class="glow" x="-7" y="-39" width="14" height="14" rx="2" fill="#00A6D6"/><path d="M-9 -49V-56M-9 -15V-8M-17 -41H-24M17 -41H24" fill="none" stroke="#00A6D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -49V-56M0 -15V-8M-17 -32H-24M17 -32H24" fill="none" stroke="#00A6D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 -49V-56M9 -15V-8M-17 -23H-24M17 -23H24" fill="none" stroke="#00A6D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="630" y="318" class="display" font-size="21" fill="#0E1030" font-weight="800"><tspan x="630" dy="0">Applied AI Systems</tspan></text>
+<rect x="630" y="343" width="3" height="16" rx="1.5" fill="#00A6D6"/><text x="644" y="356" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="644" dy="0">Agentic AI workflows</tspan></text><path d="M630 372H850" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="630" y="381" width="3" height="16" rx="1.5" fill="#00A6D6"/><text x="644" y="394" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="644" dy="0">Generative media at scale</tspan></text><path d="M630 410H850" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="630" y="419" width="3" height="16" rx="1.5" fill="#00A6D6"/><text x="644" y="432" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="644" dy="0">Human-in-the-loop governance</tspan></text><path d="M630 448H850" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="630" y="457" width="3" height="16" rx="1.5" fill="#00A6D6"/><text x="644" y="470" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="644" dy="0">AI-native operations</tspan></text>
+<path d="M630 550H850" stroke="#00A6D6" stroke-dasharray="2 4"/>
+<text x="630" y="572" class="sans" font-size="13" fill="#00A6D6" font-weight="800">✓</text>
+<text x="648" y="572" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="648" dy="0">Agentic video &amp; publishing</tspan><tspan x="648" dy="17">pipelines, end to end</tspan></text>
+</g>
+<g class="rise" style="animation-delay:0.46s">
+<rect x="888" y="214" width="264" height="397" rx="22" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect x="910" y="214" width="44" height="4" rx="2" fill="#9B5CFF"/>
+<circle cx="935" cy="262" r="25" fill="#9B5CFF" fill-opacity=".1"/>
+<g transform="translate(935 281) scale(0.62)"><g class="sway" style="animation-delay:-3.0s" filter="url(#glow)"><path d="M0 -56L-20 -34" fill="none" stroke="#9B5CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M0 -56L20 -34" fill="none" stroke="#9B5CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M-20 -34L-10 -10" fill="none" stroke="#9B5CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M20 -34L14 -10" fill="none" stroke="#9B5CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M-20 -34L20 -34" fill="none" stroke="#9B5CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M-10 -10L14 -10" fill="none" stroke="#9B5CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><circle class="tw" style="animation-delay:-0.0s" cx="0" cy="-56" r="4.5" fill="#9B5CFF"/><circle class="tw" style="animation-delay:-0.6s" cx="-20" cy="-34" r="4.5" fill="#9B5CFF"/><circle class="tw" style="animation-delay:-1.2s" cx="20" cy="-34" r="4.5" fill="#9B5CFF"/><circle class="tw" style="animation-delay:-1.8s" cx="-10" cy="-10" r="4.5" fill="#9B5CFF"/><circle class="tw" style="animation-delay:-2.4s" cx="14" cy="-10" r="4.5" fill="#9B5CFF"/></g></g>
+<text x="910" y="318" class="display" font-size="21" fill="#0E1030" font-weight="800"><tspan x="910" dy="0">Product &amp;</tspan><tspan x="910" dy="25">Leadership</tspan></text>
+<rect x="910" y="368" width="3" height="16" rx="1.5" fill="#9B5CFF"/><text x="924" y="381" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="924" dy="0">Product discovery &amp; 0→1</tspan></text><path d="M910 397H1130" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="910" y="406" width="3" height="16" rx="1.5" fill="#9B5CFF"/><text x="924" y="419" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="924" dy="0">Cross-functional execution</tspan></text><path d="M910 435H1130" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="910" y="444" width="3" height="16" rx="1.5" fill="#9B5CFF"/><text x="924" y="457" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="924" dy="0">Stakeholder leadership</tspan></text><path d="M910 473H1130" stroke="#E4DFF7" stroke-opacity=".8"/><rect x="910" y="482" width="3" height="16" rx="1.5" fill="#9B5CFF"/><text x="924" y="495" class="sans" font-size="14" fill="#0E1030" font-weight="650"><tspan x="924" dy="0">Founder &amp; team mentorship</tspan></text>
+<path d="M910 550H1130" stroke="#9B5CFF" stroke-dasharray="2 4"/>
+<text x="910" y="572" class="sans" font-size="13" fill="#9B5CFF" font-weight="800">✓</text>
+<text x="928" y="572" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="928" dy="0">Mentored and judged national</tspan><tspan x="928" dy="17">hackathon teams</tspan></text>
+</g>
+<g class="rise" style="animation-delay:.6s">
+<style>.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.8s ease-out infinite}@keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(2.1);opacity:0}}</style>
+<rect x="48" y="639" width="1104" height="424" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.4" filter="url(#shadow)"/>
+<rect x="70" y="639" width="44" height="4" rx="2" fill="url(#ng)"/>
+<text x="72" y="683" class="mono" font-size="13" fill="#6A3DF5" font-weight="700" letter-spacing="2.5">EXHIBIT 1 · WHERE I CREATE THE MOST VALUE</text>
+<text x="72" y="711" class="display" font-size="17" fill="#0E1030" font-weight="700" letter-spacing="-0.2">Hand me the mandate: outcomes I can own from day one.</text>
+<rect x="128" y="747" width="466" height="226" rx="10" fill="#FFFFFF" fill-opacity=".7" stroke="#E4DFF7"/>
+<rect x="132" y="751" width="227" height="107" rx="10" fill="url(#ng)" fill-opacity=".10"/>
+<rect class="glow" x="132" y="751" width="227" height="107" rx="10" fill="none" stroke="url(#ng)" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M361 747V973 M128 860H594" stroke="#D3CAF4" stroke-width="1.2"/>
+<g opacity="1"><text x="144" y="773" class="mono" font-size="12" fill="#6A3DF5" font-weight="700" letter-spacing="1.5">SWEET SPOT</text></g>
+<g opacity="0.75"><text x="377" y="773" class="mono" font-size="12" fill="#575C7E" font-weight="700" letter-spacing="1.5">SCALE OR KILL</text></g>
+<g opacity="0.75"><text x="144" y="959" class="mono" font-size="12" fill="#575C7E" font-weight="700" letter-spacing="1.5">SELL THE STORY</text></g>
+<g opacity="0.75"><text x="377" y="959" class="mono" font-size="12" fill="#575C7E" font-weight="700" letter-spacing="1.5">RUN AT SCALE</text></g>
+<text x="144" y="791" class="sans" font-size="12" fill="#575C7E" font-weight="600">zero to one, highest ambiguity</text>
+<path d="M114 973V745" stroke="#0E1030" stroke-width="1.4"/><path d="M114 739 l-4 8 h8z" fill="#0E1030"/>
+<path d="M114 987H596" stroke="#0E1030" stroke-width="1.4"/><path d="M602 987 l-8 -4 v8z" fill="#0E1030"/>
+<g transform="translate(102 860) rotate(-90)"><text x="0" y="0" class="mono" font-size="12" fill="#0E1030" font-weight="700" text-anchor="middle" letter-spacing="2">AMBIGUITY</text></g>
+<text x="98" y="755" class="mono" font-size="12" fill="#575C7E" font-weight="600" text-anchor="end">HIGH</text>
+<text x="98" y="973" class="mono" font-size="12" fill="#575C7E" font-weight="600" text-anchor="end">LOW</text>
+<text x="186.25" y="1009" class="sans" font-size="12.5" fill="#575C7E" font-weight="600" text-anchor="middle">Idea</text>
+<text x="302.75" y="1009" class="sans" font-size="12.5" fill="#575C7E" font-weight="600" text-anchor="middle">Validate</text>
+<text x="419.25" y="1009" class="sans" font-size="12.5" fill="#575C7E" font-weight="600" text-anchor="middle">Launch</text>
+<text x="535.75" y="1009" class="sans" font-size="12.5" fill="#575C7E" font-weight="600" text-anchor="middle">Scale</text>
+<text x="594" y="1029" class="mono" font-size="12" fill="#0E1030" font-weight="700" text-anchor="end" letter-spacing="2">STAGE</text>
+<g class="pop" style="animation-delay:1.10s">
+<circle class="ring" style="animation-delay:0.0s" cx="227.24" cy="831.52" r="16" fill="none" stroke="#6A3DF5" stroke-width="2"/>
+<circle cx="227.24" cy="831.52" r="24" fill="#6A3DF5" fill-opacity=".14"/>
+<circle cx="227.24" cy="831.52" r="16" fill="#6A3DF5"/>
+<circle cx="227.24" cy="831.52" r="16" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="227.24" y="836.52" class="display" font-size="14" fill="#FFFFFF" font-weight="800" text-anchor="middle">1</text>
+</g>
+<g class="pop" style="animation-delay:1.30s">
+<circle class="ring" style="animation-delay:0.7s" cx="444.6" cy="817.28" r="16" fill="none" stroke="#FF2D87" stroke-width="2"/>
+<circle cx="444.6" cy="817.28" r="24" fill="#FF2D87" fill-opacity=".14"/>
+<circle cx="444.6" cy="817.28" r="16" fill="#FF2D87"/>
+<circle cx="444.6" cy="817.28" r="16" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="444.6" y="822.28" class="display" font-size="14" fill="#FFFFFF" font-weight="800" text-anchor="middle">2</text>
+</g>
+<g class="pop" style="animation-delay:1.50s">
+<circle class="ring" style="animation-delay:1.4s" cx="277.4" cy="902.72" r="16" fill="none" stroke="#00A6D6" stroke-width="2"/>
+<circle cx="277.4" cy="902.72" r="24" fill="#00A6D6" fill-opacity=".14"/>
+<circle cx="277.4" cy="902.72" r="16" fill="#00A6D6"/>
+<circle cx="277.4" cy="902.72" r="16" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="277.4" y="907.72" class="display" font-size="14" fill="#FFFFFF" font-weight="800" text-anchor="middle">3</text>
+</g>
+<g class="pop" style="animation-delay:1.70s">
+<circle class="ring" style="animation-delay:2.1s" cx="503.12" cy="909.84" r="16" fill="none" stroke="#FF8A00" stroke-width="2"/>
+<circle cx="503.12" cy="909.84" r="24" fill="#FF8A00" fill-opacity=".14"/>
+<circle cx="503.12" cy="909.84" r="16" fill="#FF8A00"/>
+<circle cx="503.12" cy="909.84" r="16" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="503.12" y="914.84" class="display" font-size="14" fill="#FFFFFF" font-weight="800" text-anchor="middle">4</text>
+</g>
+<text x="650" y="743" class="mono" font-size="12" fill="#575C7E" font-weight="700" letter-spacing="2">MANDATE</text>
+<text x="1128" y="743" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end" letter-spacing="2">EVIDENCE ✓</text>
+<path d="M650 755H1128" stroke="#0E1030" stroke-width="1.2"/>
+<g class="rise" style="animation-delay:1.00s">
+<circle cx="662" cy="779" r="12" fill="#6A3DF5" fill-opacity=".12"/>
+<text x="662" y="784" class="display" font-size="13" fill="#6A3DF5" font-weight="800" text-anchor="middle">1</text>
+<text x="686" y="784" class="display" font-size="16" fill="#0E1030" font-weight="750"><tspan x="686" dy="0">Take an idea from zero to a validated launch</tspan></text>
+<text x="686" y="802" class="sans" font-size="12.5" fill="#6A3DF5" font-weight="800">✓</text>
+<text x="702" y="802" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="702" dy="0">Top 100 of ~1,150 ideas in a state programme</tspan></text>
+</g>
+<path d="M650 809.5H1128" stroke="#E4DFF7"/>
+<g class="rise" style="animation-delay:1.15s">
+<circle cx="662" cy="833.5" r="12" fill="#FF2D87" fill-opacity=".12"/>
+<text x="662" y="838.5" class="display" font-size="13" fill="#FF2D87" font-weight="800" text-anchor="middle">2</text>
+<text x="686" y="838.5" class="display" font-size="16" fill="#0E1030" font-weight="750"><tspan x="686" dy="0">Make the hard call: scale it or kill it</tspan></text>
+<text x="686" y="856.5" class="sans" font-size="12.5" fill="#FF2D87" font-weight="800">✓</text>
+<text x="702" y="856.5" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="702" dy="0">Shut a pilot when capex broke the unit economics</tspan></text>
+</g>
+<path d="M650 864H1128" stroke="#E4DFF7"/>
+<g class="rise" style="animation-delay:1.30s">
+<circle cx="662" cy="888" r="12" fill="#00A6D6" fill-opacity=".12"/>
+<text x="662" y="893" class="display" font-size="13" fill="#00A6D6" font-weight="800" text-anchor="middle">3</text>
+<text x="686" y="893" class="display" font-size="16" fill="#0E1030" font-weight="750"><tspan x="686" dy="0">Turn complex tech into a story that wins rooms</tspan></text>
+<text x="686" y="911" class="sans" font-size="12.5" fill="#00A6D6" font-weight="800">✓</text>
+<text x="702" y="911" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="702" dy="0">Story-led pitches that won national hackathons</tspan></text>
+</g>
+<path d="M650 918.5H1128" stroke="#E4DFF7"/>
+<g class="rise" style="animation-delay:1.45s">
+<circle cx="662" cy="942.5" r="12" fill="#FF8A00" fill-opacity=".12"/>
+<text x="662" y="947.5" class="display" font-size="13" fill="#FF8A00" font-weight="800" text-anchor="middle">4</text>
+<text x="686" y="947.5" class="display" font-size="16" fill="#0E1030" font-weight="750"><tspan x="686" dy="0">Stand up programmes that run at scale</tspan></text>
+<text x="686" y="965.5" class="sans" font-size="12.5" fill="#FF8A00" font-weight="800">✓</text>
+<text x="702" y="965.5" class="sans" font-size="12.5" fill="#575C7E" font-weight="600"><tspan x="702" dy="0">10+ institutions, 1,000+ attendee hackathons</tspan></text>
+</g>
+<text x="72" y="1043" class="sans" font-size="12" fill="#575C7E" font-weight="500">Exhibit 1. Positioning is self-assessed; proof points are from the resume.</text>
+</g>
+<path d="M56 1095H1144" stroke="url(#neon)" stroke-opacity=".55"/><rect class="scan" x="-200" y="1094" width="200" height="2" fill="url(#fade)"/><g transform="translate(599.2 1095.0) rotate(45)"><rect x="-4.2" y="-4.2" width="8.4" height="8.4" fill="#6A3DF5" fill-opacity="0.9" stroke="#6A3DF5" stroke-width="1.3" filter="url(#glow)"/></g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="1127.5" rx="24" fill="none" stroke="#E4DFF7"/>
+</svg>

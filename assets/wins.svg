@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="784" viewBox="0 0 1200 784" role="img" aria-label="Won on stage">
+<title>Won on stage</title>
+<defs><clipPath id="pg"><rect width="100%" height="100%" rx="24"/></clipPath><filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2" result="b"/><feComponentTransfer in="b" result="c"><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3A1FA8" flood-opacity=".13"/></filter><filter id="cshadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#6A3DF5" flood-opacity=".35"/></filter><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D3CAF4"/></pattern><linearGradient id="neon" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#00A6D6"/><stop offset=".35" stop-color="#6A3DF5"/><stop offset=".7" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00A6D6"/><stop offset=".4" stop-color="#6A3DF5"/><stop offset=".75" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/><animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient><linearGradient id="ng" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".55" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="ngA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".35" stop-color="#FF2D87"/><stop offset=".7" stop-color="#FF8A00"/><stop offset="1" stop-color="#00A6D6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;700 0" dur="7s" repeatCount="indefinite"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5" stop-opacity="0"/><stop offset=".5" stop-color="#FF2D87"/><stop offset="1" stop-color="#6A3DF5" stop-opacity="0"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".72"/></linearGradient><clipPath id="pol"><rect x="18" y="18" width="226" height="226"/></clipPath><linearGradient id="polg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEEAFF"/><stop offset="1" stop-color="#ECE7FF"/></linearGradient></defs>
+<style>
+.serif{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.display{font-family:Inter,'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinf{transform-box:view-box;animation:spinf 9s linear infinite}
+@keyframes spinf{to{transform:rotate(360deg)}}
+.spinr{transform-box:view-box;animation:spinr 14s linear infinite}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.flow{animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.drawp{stroke-dasharray:100;animation:drawp 1.8s ease both}
+@keyframes drawp{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.sway{animation:bob 7s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.glow{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.35}}
+.flick{animation:flick 7s linear infinite}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.35}92%{opacity:1}94%{opacity:.6}95%{opacity:1}}
+.scan{animation:scan 6s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes scan{from{transform:translateX(-200px)}to{transform:translateX(1250px)}}
+.sweep{animation:sweep 3.6s ease-in infinite}
+@keyframes sweep{from{transform:translateY(0);opacity:.9}to{transform:translateY(var(--d,60px));opacity:0}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.eye{transform-box:fill-box;transform-origin:center;animation:eye 4.6s infinite}@keyframes eye{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.d1{animation:d1 16s ease-in-out infinite alternate}@keyframes d1{to{transform:translate(90px,60px)}}
+.d2{animation:d2 20s ease-in-out infinite alternate}@keyframes d2{to{transform:translate(-110px,50px)}}
+.d3{animation:d3 13s ease-in-out infinite alternate}@keyframes d3{to{transform:translate(70px,-80px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#pg)">
+<rect width="1200" height="784" fill="#F7F5FF"/><g filter="url(#blur)" opacity="0.32"><g class="d1"><circle cx="1104" cy="20" r="230" fill="#6A3DF5"/></g><g class="d2"><circle cx="840" cy="-60" r="170" fill="#FF2D87"/></g><g class="d3"><circle cx="60" cy="804" r="230" fill="#00A6D6"/></g><g class="d2"><circle cx="420" cy="864" r="150" fill="#FF8A00"/></g></g><rect width="1200" height="784" fill="url(#grid)" opacity=".55"/>
+<text class="display" x="1160" y="168" font-size="180" font-weight="800" text-anchor="end" letter-spacing="-8" fill="none" stroke="url(#ng)" stroke-width="1.6" opacity=".35">03</text>
+<g class="rise">
+<rect x="54" y="38" width="129.7" height="31.25" rx="15.625" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.4"/><circle class="glow" cx="72" cy="53.625" r="4" fill="#6A3DF5"/><text x="84" y="58.125" class="mono" font-size="12.5" fill="#6A3DF5" font-weight="700" letter-spacing="1.8">03 — WINS</text>
+<text x="54" y="116" class="display" font-size="44" fill="#0E1030" font-weight="800" letter-spacing="-1.5">Won on stage</text>
+<text x="56" y="150" class="sans" font-size="18" fill="#575C7E">Judged by founders, CXOs, government officials and VCs.</text>
+</g>
+<g transform="rotate(0 173 301)">
+<g class="rise" style="animation-delay:0.10s">
+<rect x="48" y="176" width="250" height="250" rx="16" fill="#FFFFFF" stroke="#6A3DF5" stroke-opacity=".55" filter="url(#shadow)"/>
+<rect x="48" y="176" width="250" height="250" rx="16" fill="#6A3DF5" opacity=".05"/>
+<rect x="78" y="174.5" width="56" height="3" rx="1.5" fill="#6A3DF5" filter="url(#glow)"/>
+<text x="78" y="242" class="display" font-size="22" fill="#6A3DF5" font-weight="800" letter-spacing="-0.5" filter="url(#glow)">WORLD RECORD</text>
+<text x="78" y="270" class="sans" font-size="11.5" fill="#0E1030" font-weight="800" letter-spacing="1.2">AUGMENTED REALITY</text>
+<path d="M78 286H118" stroke="#6A3DF5" stroke-opacity=".5"/>
+<text x="78" y="314" class="serif" font-size="17" fill="#0E1030"><tspan x="78" dy="0">World Records India,</tspan><tspan x="78" dy="22">2024</tspan></text>
+<text x="78" y="368" class="sans" font-size="13.5" fill="#575C7E"><tspan x="78" dy="0">AR storytelling textbook,</tspan><tspan x="78" dy="19">built in 2 months.</tspan></text>
+</g></g>
+<g transform="rotate(0 447 301)">
+<g class="rise" style="animation-delay:0.22s">
+<rect x="322" y="176" width="250" height="250" rx="16" fill="#FFFFFF" stroke="#FF2D87" stroke-opacity=".55" filter="url(#shadow)"/>
+<rect x="322" y="176" width="250" height="250" rx="16" fill="#FF2D87" opacity=".05"/>
+<rect x="352" y="174.5" width="56" height="3" rx="1.5" fill="#FF2D87" filter="url(#glow)"/>
+<text x="352" y="242" class="display" font-size="29" fill="#FF2D87" font-weight="800" letter-spacing="-0.5" filter="url(#glow)">₹2,00,000</text>
+<text x="352" y="270" class="sans" font-size="11.5" fill="#0E1030" font-weight="800" letter-spacing="1.2">WINNER · TEAM LEAD</text>
+<path d="M352 286H392" stroke="#FF2D87" stroke-opacity=".5"/>
+<text x="352" y="314" class="serif" font-size="17" fill="#0E1030"><tspan x="352" dy="0">Techathon National</tspan><tspan x="352" dy="22">2024</tspan></text>
+<text x="352" y="368" class="sans" font-size="13.5" fill="#575C7E"><tspan x="352" dy="0">1st of 197 teams from 9</tspan><tspan x="352" dy="19">states.</tspan></text>
+</g></g>
+<g transform="rotate(0 721 301)">
+<g class="rise" style="animation-delay:0.34s">
+<rect x="596" y="176" width="250" height="250" rx="16" fill="#FFFFFF" stroke="#00A6D6" stroke-opacity=".55" filter="url(#shadow)"/>
+<rect x="596" y="176" width="250" height="250" rx="16" fill="#00A6D6" opacity=".05"/>
+<rect x="626" y="174.5" width="56" height="3" rx="1.5" fill="#00A6D6" filter="url(#glow)"/>
+<text x="626" y="242" class="display" font-size="36" fill="#00A6D6" font-weight="800" letter-spacing="-0.5" filter="url(#glow)">$4,000</text>
+<text x="626" y="270" class="sans" font-size="11.5" fill="#0E1030" font-weight="800" letter-spacing="1.2">WINNER · 2 AWARDS</text>
+<path d="M626 286H666" stroke="#00A6D6" stroke-opacity=".5"/>
+<text x="626" y="314" class="serif" font-size="17" fill="#0E1030"><tspan x="626" dy="0">OpenServ AI Intl.</tspan><tspan x="626" dy="22">Hackathon</tspan></text>
+<text x="626" y="368" class="sans" font-size="13.5" fill="#575C7E"><tspan x="626" dy="0">Community Choice + Best</tspan><tspan x="626" dy="19">DeFi Use Case for AssureFi.</tspan></text>
+</g></g>
+<g transform="rotate(0 173 575)">
+<g class="rise" style="animation-delay:0.46s">
+<rect x="48" y="450" width="250" height="250" rx="16" fill="#FFFFFF" stroke="#FF8A00" stroke-opacity=".55" filter="url(#shadow)"/>
+<rect x="48" y="450" width="250" height="250" rx="16" fill="#FF8A00" opacity=".05"/>
+<rect x="78" y="448.5" width="56" height="3" rx="1.5" fill="#FF8A00" filter="url(#glow)"/>
+<text x="78" y="516" class="display" font-size="36" fill="#FF8A00" font-weight="800" letter-spacing="-0.5" filter="url(#glow)">₹75,000</text>
+<text x="78" y="544" class="sans" font-size="10.5263" fill="#0E1030" font-weight="800" letter-spacing="1.2">1ST RUNNER-UP · DESIGN</text>
+<path d="M78 560H118" stroke="#FF8A00" stroke-opacity=".5"/>
+<text x="78" y="588" class="serif" font-size="17" fill="#0E1030"><tspan x="78" dy="0">IMAGINE Hackathon,</tspan><tspan x="78" dy="22">PIWOT'25</tspan></text>
+<text x="78" y="642" class="sans" font-size="13.5" fill="#575C7E"><tspan x="78" dy="0">Top 2% of 15,000+; finale</tspan><tspan x="78" dy="19">with 100+ CXOs &amp; VCs.</tspan></text>
+</g></g>
+<g transform="rotate(0 447 575)">
+<g class="rise" style="animation-delay:0.58s">
+<rect x="322" y="450" width="250" height="250" rx="16" fill="#FFFFFF" stroke="#9B5CFF" stroke-opacity=".55" filter="url(#shadow)"/>
+<rect x="322" y="450" width="250" height="250" rx="16" fill="#9B5CFF" opacity=".05"/>
+<rect x="352" y="448.5" width="56" height="3" rx="1.5" fill="#9B5CFF" filter="url(#glow)"/>
+<text x="352" y="516" class="display" font-size="36" fill="#9B5CFF" font-weight="800" letter-spacing="-0.5" filter="url(#glow)">₹25,000</text>
+<text x="352" y="544" class="sans" font-size="11.5" fill="#0E1030" font-weight="800" letter-spacing="1.2">1ST RUNNER-UP</text>
+<path d="M352 560H392" stroke="#9B5CFF" stroke-opacity=".5"/>
+<text x="352" y="588" class="serif" font-size="17" fill="#0E1030"><tspan x="352" dy="0">KnowCode 1.0 Hackathon</tspan></text>
+<text x="352" y="620" class="sans" font-size="13.5" fill="#575C7E"><tspan x="352" dy="0">Top 35 of 1,300+ teams;</tspan><tspan x="352" dy="19">runner-up in the final.</tspan></text>
+</g></g>
+<g transform="rotate(0 721 575)">
+<g class="rise" style="animation-delay:0.70s">
+<rect x="596" y="450" width="250" height="250" rx="16" fill="#FFFFFF" stroke="#6A3DF5" stroke-opacity=".55" filter="url(#shadow)"/>
+<rect x="596" y="450" width="250" height="250" rx="16" fill="#6A3DF5" opacity=".05"/>
+<rect x="626" y="448.5" width="56" height="3" rx="1.5" fill="#6A3DF5" filter="url(#glow)"/>
+<text x="626" y="516" class="display" font-size="36" fill="#6A3DF5" font-weight="800" letter-spacing="-0.5" filter="url(#glow)">JUDGE</text>
+<text x="626" y="544" class="sans" font-size="8.57788" fill="#0E1030" font-weight="800" letter-spacing="1.2">MENTOR &amp; PRESENTATION JUDGE</text>
+<path d="M626 560H666" stroke="#6A3DF5" stroke-opacity=".5"/>
+<text x="626" y="588" class="serif" font-size="17" fill="#0E1030"><tspan x="626" dy="0">YOLO National</tspan><tspan x="626" dy="22">Hackathon</tspan></text>
+<text x="626" y="642" class="sans" font-size="13.5" fill="#575C7E"><tspan x="626" dy="0">Mentored and judged teams</tspan><tspan x="626" dy="19">for 23 Ventures.</tspan></text>
+</g></g>
+<g transform="translate(900 172)"><g class="bob">
+<rect width="262" height="318" rx="6" fill="#FFFFFF" stroke="url(#edge)" stroke-opacity=".7" filter="url(#shadow)"/>
+<g clip-path="url(#pol)"><rect x="18" y="18" width="226" height="226" fill="#6A3DF5"/><g filter="url(#blur)" opacity="1"><g class="d1"><circle cx="51.9" cy="51.9" r="124.3" fill="#00A6D6"/></g><g class="d2"><circle cx="221.4" cy="74.5" r="113" fill="#FF2D87"/></g><g class="d3"><circle cx="187.5" cy="232.7" r="124.3" fill="#FF8A00"/></g><g class="d1"><circle cx="63.2" cy="221.4" r="101.7" fill="#9B5CFF"/></g><g class="d3"><circle cx="131" cy="131" r="67.8" fill="#FF2D87"/></g></g></g><g clip-path="url(#pol)"><g transform="translate(131 122)"><circle r="70" fill="none" stroke="#fff" stroke-opacity=".4"/><circle r="50.4" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="3 6"/><g class="spinf"><circle r="70" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="96.8 999" filter="url(#glow)"/><circle cx="70" cy="0" r="3.5" fill="#FFFFFF" filter="url(#glow)"/></g><g class="spinr"><circle cx="0" cy="-50.4" r="2.6" fill="#fff" filter="url(#glow)"/></g></g></g><text x="131" y="134" class="display" font-size="32" fill="#FFFFFF" font-weight="800" text-anchor="middle" letter-spacing="-1">On stage</text><text x="131" y="222" class="mono" font-size="9.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="2.5">PITCH · BUILD · WIN</text>
+<text x="131" y="286" class="serif" font-size="17" fill="#0E1030" text-anchor="middle">Where the work gets judged.</text>
+</g></g>
+<g transform="translate(900 552)"><g class="rise" style="animation-delay:.9s">
+<rect width="262" height="132" rx="14" fill="#FFFFFF" stroke="#6A3DF5" stroke-opacity=".5" filter="url(#shadow)"/>
+<text x="22" y="34" class="sans" font-size="11.5" fill="#0E1030" font-weight="800" letter-spacing="2">ALSO SELECTED</text>
+<text x="22" y="74" class="display" font-size="27" fill="#6A3DF5" font-weight="800">ETHGlobal 2026</text>
+<text x="22" y="108" class="display" font-size="22" fill="#0E1030" font-weight="800">1,400+ hackers</text>
+</g></g>
+<path d="M56 750H1144" stroke="url(#neon)" stroke-opacity=".55"/><rect class="scan" x="-200" y="749" width="200" height="2" fill="url(#fade)"/><g transform="translate(599.2 750.0) rotate(45)"><rect x="-4.2" y="-4.2" width="8.4" height="8.4" fill="#6A3DF5" fill-opacity="0.9" stroke="#6A3DF5" stroke-width="1.3" filter="url(#glow)"/></g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="782.5" rx="24" fill="none" stroke="#E4DFF7"/>
+</svg>

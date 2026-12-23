@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Let's build something people remember.">
+<title>Let's build something people remember.</title>
+<defs><clipPath id="pg"><rect width="100%" height="100%" rx="24"/></clipPath><filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2" result="b"/><feComponentTransfer in="b" result="c"><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3A1FA8" flood-opacity=".13"/></filter><filter id="cshadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#6A3DF5" flood-opacity=".35"/></filter><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D3CAF4"/></pattern><linearGradient id="neon" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#00A6D6"/><stop offset=".35" stop-color="#6A3DF5"/><stop offset=".7" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00A6D6"/><stop offset=".4" stop-color="#6A3DF5"/><stop offset=".75" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/><animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient><linearGradient id="ng" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".55" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="ngA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".35" stop-color="#FF2D87"/><stop offset=".7" stop-color="#FF8A00"/><stop offset="1" stop-color="#00A6D6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;700 0" dur="7s" repeatCount="indefinite"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5" stop-opacity="0"/><stop offset=".5" stop-color="#FF2D87"/><stop offset="1" stop-color="#6A3DF5" stop-opacity="0"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".72"/></linearGradient></defs>
+<style>
+.serif{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.display{font-family:Inter,'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinf{transform-box:view-box;animation:spinf 9s linear infinite}
+@keyframes spinf{to{transform:rotate(360deg)}}
+.spinr{transform-box:view-box;animation:spinr 14s linear infinite}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.flow{animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.drawp{stroke-dasharray:100;animation:drawp 1.8s ease both}
+@keyframes drawp{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.sway{animation:bob 7s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.glow{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.35}}
+.flick{animation:flick 7s linear infinite}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.35}92%{opacity:1}94%{opacity:.6}95%{opacity:1}}
+.scan{animation:scan 6s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes scan{from{transform:translateX(-200px)}to{transform:translateX(1250px)}}
+.sweep{animation:sweep 3.6s ease-in infinite}
+@keyframes sweep{from{transform:translateY(0);opacity:.9}to{transform:translateY(var(--d,60px));opacity:0}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.eye{transform-box:fill-box;transform-origin:center;animation:eye 4.6s infinite}@keyframes eye{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.d1{animation:d1 16s ease-in-out infinite alternate}@keyframes d1{to{transform:translate(90px,60px)}}
+.d2{animation:d2 20s ease-in-out infinite alternate}@keyframes d2{to{transform:translate(-110px,50px)}}
+.d3{animation:d3 13s ease-in-out infinite alternate}@keyframes d3{to{transform:translate(70px,-80px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#pg)">
+<rect width="1200" height="400" fill="#6A3DF5"/>
+<g filter="url(#blur)" opacity="1"><g class="d1"><circle cx="80" cy="40" r="260" fill="#00A6D6"/></g><g class="d2"><circle cx="560" cy="420" r="260" fill="#FF2D87"/></g><g class="d3"><circle cx="1100" cy="60" r="240" fill="#FF8A00"/></g><g class="d1"><circle cx="900" cy="380" r="220" fill="#9B5CFF"/></g><g class="d3"><circle cx="340" cy="160" r="160" fill="#FF2D87"/></g></g>
+<rect width="1200" height="400" fill="url(#grid)" opacity=".18"/>
+<circle class="tw" style="animation-delay:-1.6s;animation-duration:4.3s" cx="39.7" cy="373.8" r="2.2" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-1.3s;animation-duration:3.0s" cx="92.4" cy="89.8" r="1.0" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-4.7s;animation-duration:3.8s" cx="178.3" cy="252.8" r="1.1" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-1.9s;animation-duration:4.2s" cx="1130.8" cy="135.7" r="2.2" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-4.7s;animation-duration:5.4s" cx="786.9" cy="109.9" r="1.2" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-4.0s;animation-duration:5.1s" cx="434.4" cy="228.2" r="1.4" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.0s;animation-duration:2.6s" cx="314.4" cy="126.4" r="1.6" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-3.9s;animation-duration:4.2s" cx="438.4" cy="364.0" r="1.3" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-0.8s;animation-duration:3.8s" cx="652.6" cy="113.7" r="1.9" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-3.5s;animation-duration:5.1s" cx="70.0" cy="88.0" r="1.7" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-4.8s;animation-duration:3.2s" cx="192.1" cy="39.3" r="1.8" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-0.6s;animation-duration:4.3s" cx="271.4" cy="245.2" r="1.4" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.1s;animation-duration:3.2s" cx="458.6" cy="279.1" r="1.9" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-0.0s;animation-duration:5.0s" cx="276.3" cy="129.1" r="1.8" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-3.4s;animation-duration:2.6s" cx="514.8" cy="136.3" r="1.5" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-4.5s;animation-duration:4.5s" cx="663.0" cy="144.0" r="1.7" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-1.9s;animation-duration:4.2s" cx="866.7" cy="122.3" r="2.2" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-3.6s;animation-duration:4.4s" cx="975.9" cy="155.8" r="1.6" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-1.8s;animation-duration:4.2s" cx="674.5" cy="238.3" r="1.1" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.5s;animation-duration:3.9s" cx="1067.1" cy="266.9" r="2.1" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.0s;animation-duration:3.8s" cx="598.4" cy="65.7" r="2.2" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.8s;animation-duration:4.1s" cx="873.1" cy="105.3" r="1.9" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-0.9s;animation-duration:3.8s" cx="46.5" cy="71.6" r="1.7" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-0.6s;animation-duration:4.8s" cx="764.6" cy="262.2" r="2.4" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.5s;animation-duration:2.5s" cx="453.0" cy="163.5" r="1.9" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-2.8s;animation-duration:3.4s" cx="1057.6" cy="26.6" r="1.4" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-0.9s;animation-duration:5.0s" cx="715.9" cy="247.6" r="1.9" fill="#FFFFFF"/><circle class="tw" style="animation-delay:-1.5s;animation-duration:2.6s" cx="1005.6" cy="159.0" r="1.8" fill="#FFFFFF"/>
+<text x="56" y="72" class="mono" font-size="13" fill="#FFFFFF" font-weight="700" letter-spacing="3">SIGNING OFF</text>
+<g class="rise"><text x="52" y="138" class="display" font-size="52" fill="#FFFFFF" font-weight="800"><tspan x="52" dy="0">Let's build something</tspan><tspan x="52" dy="60">people remember.</tspan></text></g>
+<text x="56" y="278" class="display" font-size="38" fill="#FFFFFF" font-weight="800" letter-spacing="-1" opacity=".92">Dhruvaraj Nikkam</text>
+<g transform="translate(930 190)"><circle r="136" fill="none" stroke="#fff" stroke-opacity=".4"/><circle r="97.92" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="3 6"/><g class="spinf"><circle r="136" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="188.0 999" filter="url(#glow)"/><circle cx="136" cy="0" r="3.5" fill="#FFFFFF" filter="url(#glow)"/></g><g class="spinr"><circle cx="0" cy="-97.92" r="2.6" fill="#fff" filter="url(#glow)"/></g></g>
+<g transform="translate(930 190)">
+<path id="fb" d="M -76 0 a 76 76 0 1 1 152 0 a 76 76 0 1 1 -152 0" fill="none"/>
+<circle r="96" fill="#FFFFFF" filter="url(#shadow)"/>
+<circle r="94" fill="none" stroke="url(#edge)" stroke-width="4"/>
+<circle r="62" fill="none" stroke="#D3CAF4" stroke-dasharray="2 6"/>
+<g class="spin"><circle r="102" fill="none"/>
+<text class="mono" font-size="11.7" font-weight="700" fill="#0E1030" textLength="471.5" lengthAdjust="spacing"><textPath href="#fb" xlink:href="#fb">3× FOUNDER ✦ 7× HACKATHON WINNER ✦ AI SYSTEMS BUILDER ✦ </textPath></text>
+</g>
+<text x="0" y="12.24" class="display" font-size="34" fill="url(#ng)" font-weight="800" text-anchor="middle">DN</text>
+</g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="398.5" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity=".4"/>
+</svg>

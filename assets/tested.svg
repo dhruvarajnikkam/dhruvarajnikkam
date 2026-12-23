@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-label="Tested in the rooms that matter">
+<title>Tested in the rooms that matter</title>
+<defs><clipPath id="pg"><rect width="100%" height="100%" rx="24"/></clipPath><filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2" result="b"/><feComponentTransfer in="b" result="c"><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3A1FA8" flood-opacity=".13"/></filter><filter id="cshadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#6A3DF5" flood-opacity=".35"/></filter><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D3CAF4"/></pattern><linearGradient id="neon" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#00A6D6"/><stop offset=".35" stop-color="#6A3DF5"/><stop offset=".7" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00A6D6"/><stop offset=".4" stop-color="#6A3DF5"/><stop offset=".75" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/><animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient><linearGradient id="ng" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".55" stop-color="#FF2D87"/><stop offset="1" stop-color="#FF8A00"/></linearGradient><linearGradient id="ngA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#6A3DF5"/><stop offset=".35" stop-color="#FF2D87"/><stop offset=".7" stop-color="#FF8A00"/><stop offset="1" stop-color="#00A6D6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;700 0" dur="7s" repeatCount="indefinite"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5" stop-opacity="0"/><stop offset=".5" stop-color="#FF2D87"/><stop offset="1" stop-color="#6A3DF5" stop-opacity="0"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".72"/></linearGradient><radialGradient id="core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#6A3DF5" stop-opacity="0"/></radialGradient><linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A3DF5" stop-opacity="0"/><stop offset="1" stop-color="#FF2D87" stop-opacity=".34"/></linearGradient></defs>
+<style>
+.serif{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.display{font-family:Inter,'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinf{transform-box:view-box;animation:spinf 9s linear infinite}
+@keyframes spinf{to{transform:rotate(360deg)}}
+.spinr{transform-box:view-box;animation:spinr 14s linear infinite}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.flow{animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.drawp{stroke-dasharray:100;animation:drawp 1.8s ease both}
+@keyframes drawp{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.sway{animation:bob 7s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.glow{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.35}}
+.flick{animation:flick 7s linear infinite}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.35}92%{opacity:1}94%{opacity:.6}95%{opacity:1}}
+.scan{animation:scan 6s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes scan{from{transform:translateX(-200px)}to{transform:translateX(1250px)}}
+.sweep{animation:sweep 3.6s ease-in infinite}
+@keyframes sweep{from{transform:translateY(0);opacity:.9}to{transform:translateY(var(--d,60px));opacity:0}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.eye{transform-box:fill-box;transform-origin:center;animation:eye 4.6s infinite}@keyframes eye{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.d1{animation:d1 16s ease-in-out infinite alternate}@keyframes d1{to{transform:translate(90px,60px)}}
+.d2{animation:d2 20s ease-in-out infinite alternate}@keyframes d2{to{transform:translate(-110px,50px)}}
+.d3{animation:d3 13s ease-in-out infinite alternate}@keyframes d3{to{transform:translate(70px,-80px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#pg)">
+<rect width="1200" height="780" fill="#F7F5FF"/><g filter="url(#blur)" opacity="0.32"><g class="d1"><circle cx="1104" cy="20" r="230" fill="#6A3DF5"/></g><g class="d2"><circle cx="840" cy="-60" r="170" fill="#FF2D87"/></g><g class="d3"><circle cx="60" cy="800" r="230" fill="#00A6D6"/></g><g class="d2"><circle cx="420" cy="860" r="150" fill="#FF8A00"/></g></g><rect width="1200" height="780" fill="url(#grid)" opacity=".55"/>
+<style>.ping{transform-box:fill-box;transform-origin:center;animation:ping 8.0s ease-out infinite}@keyframes ping{0%{transform:scale(.6);opacity:0}2%{opacity:.9}18%{transform:scale(3.2);opacity:0}100%{opacity:0}}.lit{animation:lit 8.0s ease-out infinite}@keyframes lit{0%{opacity:.15}3%{opacity:1}30%{opacity:.35}100%{opacity:.15}}</style>
+<text class="display" x="1160" y="168" font-size="180" font-weight="800" text-anchor="end" letter-spacing="-8" fill="none" stroke="url(#ng)" stroke-width="1.6" opacity=".35">07</text>
+<g class="rise">
+<rect x="54" y="38" width="232" height="31.25" rx="15.625" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.4"/><circle class="glow" cx="72" cy="53.625" r="4" fill="#6A3DF5"/><text x="84" y="58.125" class="mono" font-size="12.5" fill="#6A3DF5" font-weight="700" letter-spacing="1.8">07 — PRESSURE-TESTED</text>
+<text x="54" y="116" class="display" font-size="44" fill="#0E1030" font-weight="800" letter-spacing="-1.5">Tested in the rooms that matter</text>
+<text x="56" y="150" class="sans" font-size="18" fill="#575C7E">Every idea here has faced investors, government, the C-suite and global builders.</text>
+</g>
+<circle cx="600" cy="452" r="250" fill="#FFFFFF" fill-opacity=".55" stroke="url(#edge)" stroke-width="1.6" filter="url(#shadow)"/>
+<circle cx="600" cy="452" r="92" fill="none" stroke="#D3CAF4" stroke-dasharray="3 6"/>
+<circle cx="600" cy="452" r="162" fill="none" stroke="#D3CAF4" stroke-dasharray="3 6"/>
+<circle cx="600" cy="452" r="232" fill="none" stroke="#D3CAF4" stroke-dasharray="none"/>
+<path d="M600 426L600 202" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M613 429.483L725 235.494" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M622.517 439L816.506 327" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M626 452L850 452" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M622.517 465L816.506 577" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M613 474.517L725 668.506" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M600 478L600 702" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M587 474.517L475 668.506" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M577.483 465L383.494 577" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M574 452L350 452" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M577.483 439L383.494 327" stroke="#ECE7FF" stroke-opacity=".6"/>
+<path d="M587 429.483L475 235.494" stroke="#ECE7FF" stroke-opacity=".6"/>
+<rect x="543.175" y="535" width="113.65" height="18" rx="9" fill="#F7F5FF"/>
+<text x="600" y="548" class="mono" font-size="10.5" fill="#575C7E" font-weight="700" text-anchor="middle" letter-spacing="1.5">DECISION-MAKERS</text>
+<rect x="549.685" y="605" width="100.63" height="18" rx="9" fill="#F7F5FF"/>
+<text x="600" y="618" class="mono" font-size="10.5" fill="#575C7E" font-weight="700" text-anchor="middle" letter-spacing="1.5">EXPERT JUDGES</text>
+<rect x="556.195" y="675" width="87.61" height="18" rx="9" fill="#F7F5FF"/>
+<text x="600" y="688" class="mono" font-size="10.5" fill="#575C7E" font-weight="700" text-anchor="middle" letter-spacing="1.5">OPEN ARENAS</text>
+<g><path d="M600 452 L396.85 309.753 A248 248 0 0 1 600 204 Z" fill="url(#sweep)"/><path d="M600 452V204" stroke="url(#ng)" stroke-width="2.4" stroke-linecap="round"/><animateTransform attributeName="transform" type="rotate" from="0 600 452" to="360 600 452" dur="8s" repeatCount="indefinite"/></g>
+<circle cx="600" cy="452" r="58" fill="url(#core)"/>
+<g class="pulse"><circle cx="600" cy="452" r="34" fill="url(#ngA)"/></g>
+<text x="600" y="460" class="display" font-size="22" fill="#FFFFFF" font-weight="800" text-anchor="middle" letter-spacing="-0.5">DN</text>
+<path class="drawp" pathLength="100" style="animation-delay:0.60s" d="M659.136 381.524 L834 270 L860 270" fill="none" stroke="#6A3DF5" stroke-width="1.3" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<circle class="ping" style="animation-delay:0.89s" cx="659.136" cy="381.524" r="7" fill="none" stroke="#6A3DF5" stroke-width="2"/>
+<g class="pop" style="animation-delay:0.50s"><circle cx="659.136" cy="381.524" r="9" fill="#FFFFFF" stroke="#6A3DF5" stroke-width="2.4"/><circle cx="659.136" cy="381.524" r="4" fill="#6A3DF5"/></g>
+<g class="rise" style="animation-delay:0.40s">
+<rect x="860" y="214" width="292" height="112" rx="18" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect class="lit" style="animation-delay:0.89s" x="860" y="214" width="292" height="112" rx="18" fill="none" stroke="#6A3DF5" stroke-width="2"/>
+<rect x="860" y="236" width="4" height="68" rx="2" fill="#6A3DF5"/>
+<text x="884" y="248" class="mono" font-size="12" fill="#6A3DF5" font-weight="700" letter-spacing="2">INVESTORS</text>
+<text x="1130" y="248" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end">01</text>
+<text x="884" y="276" class="sans" font-size="14.5" fill="#0E1030" font-weight="650"><tspan x="884" dy="0">Pitched VC partners from Better</tspan><tspan x="884" dy="20">Capital, She Capital and</tspan><tspan x="884" dy="20">Pentathlon Ventures</tspan></text>
+</g>
+<path class="drawp" pathLength="100" style="animation-delay:0.70s" d="M756.48 493.929 L834 420 L860 420" fill="none" stroke="#FF2D87" stroke-width="1.3" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<circle class="ping" style="animation-delay:2.33s" cx="756.48" cy="493.929" r="7" fill="none" stroke="#FF2D87" stroke-width="2"/>
+<g class="pop" style="animation-delay:0.60s"><circle cx="756.48" cy="493.929" r="9" fill="#FFFFFF" stroke="#FF2D87" stroke-width="2.4"/><circle cx="756.48" cy="493.929" r="4" fill="#FF2D87"/></g>
+<g class="rise" style="animation-delay:0.52s">
+<rect x="860" y="364" width="292" height="112" rx="18" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect class="lit" style="animation-delay:2.33s" x="860" y="364" width="292" height="112" rx="18" fill="none" stroke="#FF2D87" stroke-width="2"/>
+<rect x="860" y="386" width="4" height="68" rx="2" fill="#FF2D87"/>
+<text x="884" y="398" class="mono" font-size="12" fill="#FF2D87" font-weight="700" letter-spacing="2">C-SUITE</text>
+<text x="1130" y="398" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end">02</text>
+<text x="884" y="426" class="sans" font-size="14.5" fill="#0E1030" font-weight="650"><tspan x="884" dy="0">Judged by CEOs and CXOs; a grand</tspan><tspan x="884" dy="20">finale before 100+ C-suite</tspan><tspan x="884" dy="20">leaders</tspan></text>
+</g>
+<path class="drawp" pathLength="100" style="animation-delay:0.80s" d="M716 652.918 L834 570 L860 570" fill="none" stroke="#00A6D6" stroke-width="1.3" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<circle class="ping" style="animation-delay:3.33s" cx="716" cy="652.918" r="7" fill="none" stroke="#00A6D6" stroke-width="2"/>
+<g class="pop" style="animation-delay:0.70s"><circle cx="716" cy="652.918" r="9" fill="#FFFFFF" stroke="#00A6D6" stroke-width="2.4"/><circle cx="716" cy="652.918" r="4" fill="#00A6D6"/></g>
+<g class="rise" style="animation-delay:0.64s">
+<rect x="860" y="514" width="292" height="112" rx="18" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect class="lit" style="animation-delay:3.33s" x="860" y="514" width="292" height="112" rx="18" fill="none" stroke="#00A6D6" stroke-width="2"/>
+<rect x="860" y="536" width="4" height="68" rx="2" fill="#00A6D6"/>
+<text x="884" y="548" class="mono" font-size="12" fill="#00A6D6" font-weight="700" letter-spacing="2">GLOBAL BUILDERS</text>
+<text x="1130" y="548" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end">03</text>
+<text x="884" y="576" class="sans" font-size="14.5" fill="#0E1030" font-weight="650"><tspan x="884" dy="0">International AI hackathon:</tspan><tspan x="884" dy="20">Community Choice and Best DeFi</tspan><tspan x="884" dy="20">awards</tspan></text>
+</g>
+<path class="drawp" pathLength="100" style="animation-delay:1.10s" d="M484 251.082 L366 270 L340 270" fill="none" stroke="#FF2D87" stroke-width="1.3" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<circle class="ping" style="animation-delay:7.33s" cx="484" cy="251.082" r="7" fill="none" stroke="#FF2D87" stroke-width="2"/>
+<g class="pop" style="animation-delay:1.00s"><circle cx="484" cy="251.082" r="9" fill="#FFFFFF" stroke="#FF2D87" stroke-width="2.4"/><circle cx="484" cy="251.082" r="4" fill="#FF2D87"/></g>
+<g class="rise" style="animation-delay:1.00s">
+<rect x="48" y="214" width="292" height="112" rx="18" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect class="lit" style="animation-delay:7.33s" x="48" y="214" width="292" height="112" rx="18" fill="none" stroke="#FF2D87" stroke-width="2"/>
+<rect x="48" y="236" width="4" height="68" rx="2" fill="#FF2D87"/>
+<text x="72" y="248" class="mono" font-size="12" fill="#FF2D87" font-weight="700" letter-spacing="2">RECORD BOOKS</text>
+<text x="318" y="248" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end">06</text>
+<text x="72" y="276" class="sans" font-size="14.5" fill="#0E1030" font-weight="650"><tspan x="72" dy="0">World Records India: an AR</tspan><tspan x="72" dy="20">physics textbook, press-featured</tspan></text>
+</g>
+<path class="drawp" pathLength="100" style="animation-delay:1.00s" d="M447.77 396.593 L366 420 L340 420" fill="none" stroke="#9B5CFF" stroke-width="1.3" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<circle class="ping" style="animation-delay:6.44s" cx="447.77" cy="396.593" r="7" fill="none" stroke="#9B5CFF" stroke-width="2"/>
+<g class="pop" style="animation-delay:0.90s"><circle cx="447.77" cy="396.593" r="9" fill="#FFFFFF" stroke="#9B5CFF" stroke-width="2.4"/><circle cx="447.77" cy="396.593" r="4" fill="#9B5CFF"/></g>
+<g class="rise" style="animation-delay:0.88s">
+<rect x="48" y="364" width="292" height="112" rx="18" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect class="lit" style="animation-delay:6.44s" x="48" y="364" width="292" height="112" rx="18" fill="none" stroke="#9B5CFF" stroke-width="2"/>
+<rect x="48" y="386" width="4" height="68" rx="2" fill="#9B5CFF"/>
+<text x="72" y="398" class="mono" font-size="12" fill="#9B5CFF" font-weight="700" letter-spacing="2">FOUNDERS</text>
+<text x="318" y="398" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end">05</text>
+<text x="72" y="426" class="sans" font-size="14.5" fill="#0E1030" font-weight="650"><tspan x="72" dy="0">Founders Fellow and hackathon</tspan><tspan x="72" dy="20">judge: both sides of the pitch</tspan><tspan x="72" dy="20">table</tspan></text>
+</g>
+<path class="drawp" pathLength="100" style="animation-delay:0.90s" d="M524.638 504.769 L366 570 L340 570" fill="none" stroke="#FF8A00" stroke-width="1.3" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<circle class="ping" style="animation-delay:5.22s" cx="524.638" cy="504.769" r="7" fill="none" stroke="#FF8A00" stroke-width="2"/>
+<g class="pop" style="animation-delay:0.80s"><circle cx="524.638" cy="504.769" r="9" fill="#FFFFFF" stroke="#FF8A00" stroke-width="2.4"/><circle cx="524.638" cy="504.769" r="4" fill="#FF8A00"/></g>
+<g class="rise" style="animation-delay:0.76s">
+<rect x="48" y="514" width="292" height="112" rx="18" fill="url(#glass)" stroke="#E4DFF7" filter="url(#shadow)"/>
+<rect class="lit" style="animation-delay:5.22s" x="48" y="514" width="292" height="112" rx="18" fill="none" stroke="#FF8A00" stroke-width="2"/>
+<rect x="48" y="536" width="4" height="68" rx="2" fill="#FF8A00"/>
+<text x="72" y="548" class="mono" font-size="12" fill="#FF8A00" font-weight="700" letter-spacing="2">GOVERNMENT</text>
+<text x="318" y="548" class="mono" font-size="12" fill="#575C7E" font-weight="700" text-anchor="end">04</text>
+<text x="72" y="576" class="sans" font-size="14.5" fill="#0E1030" font-weight="650"><tspan x="72" dy="0">Pitched to government officials;</tspan><tspan x="72" dy="20">selected in a state innovation</tspan><tspan x="72" dy="20">programme</tspan></text>
+</g>
+<text x="600" y="744" class="mono" font-size="13" fill="#575C7E" font-weight="600" text-anchor="middle" letter-spacing="0.5">Inner ring: the people who decide. Outer ring: the arenas that judge at scale.</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="778.5" rx="24" fill="none" stroke="#E4DFF7"/>
+</svg>

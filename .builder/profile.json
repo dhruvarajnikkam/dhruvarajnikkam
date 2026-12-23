@@ -1,0 +1,509 @@
+{
+  "_readme": "SINGLE SOURCE OF TRUTH for the GitHub profile README. Edit this file, then run: python3 build.py   (read AGENTS.md first). Never edit profile-repo/ by hand.",
+  "github_username": "dhruvarajnikkam",
+  "name": "Dhruvaraj Nikkam",
+  "monogram": "DN",
+  "cover": {
+    "masthead_left": "THE IMPACT REPORT",
+    "masthead_right": "EDITION 2026",
+    "kicker": "Startup operator · Storyteller · AI systems builder",
+    "deck": "I turn raw ideas into outcomes people watch, use and back, and I know when to stop.",
+    "cover_lines": [
+      {
+        "big": "7×",
+        "text": "hackathon wins, ₹3L+ and $4K in prize money",
+        "color": "primary"
+      },
+      {
+        "big": "18",
+        "text": "people led to an AR world record in 2 months",
+        "color": "secondary"
+      },
+      {
+        "big": "240K+",
+        "text": "organic views on stories I wrote and edited",
+        "color": "bloom"
+      }
+    ],
+    "badge_text": "VISIONARY LEADER ✦ WORLD RECORD HOLDER ✦ "
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/dhruvaraj-nikam-778702259/",
+    "proof_of_work": "https://drive.google.com/drive/folders/1LqjYRTHx2_jcgFHWQaTvjXdipYepn7DG?usp=share_link",
+    "email": "dhruvaraj200421@gmail.com"
+  },
+  "value": {
+    "kicker": "What I bring",
+    "title": "What I bring to a team",
+    "subtitle": "Domains I operate in, and the outcomes you can hand me.",
+    "hello": "Hi, I'm Dhruvaraj!",
+    "capabilities": [
+      {
+        "title": "Venture Strategy",
+        "icon": "growth",
+        "color": "primary",
+        "domains": [
+          "0→1 venture design",
+          "Go-to-market architecture",
+          "Business models & unit economics",
+          "Capital & investor narrative"
+        ],
+        "proof": "Founders Fellow, 23 Ventures"
+      },
+      {
+        "title": "Narrative & Influence",
+        "icon": "broadcast",
+        "color": "bloom",
+        "domains": [
+          "Narrative strategy",
+          "Executive & investor storytelling",
+          "Audience & attention growth",
+          "Brand positioning"
+        ],
+        "proof": "Pitched to government officials, CXOs and VCs"
+      },
+      {
+        "title": "Applied AI Systems",
+        "icon": "chip",
+        "color": "secondary",
+        "domains": [
+          "Agentic AI workflows",
+          "Generative media at scale",
+          "Human-in-the-loop governance",
+          "AI-native operations"
+        ],
+        "proof": "Agentic video & publishing pipelines, end to end"
+      },
+      {
+        "title": "Product & Leadership",
+        "icon": "network",
+        "color": "lavender",
+        "domains": [
+          "Product discovery & 0→1",
+          "Cross-functional execution",
+          "Stakeholder leadership",
+          "Founder & team mentorship"
+        ],
+        "proof": "Mentored and judged national hackathon teams"
+      }
+    ],
+    "band": "mandates",
+    "band_title": "EXHIBIT 1 · WHERE I CREATE THE MOST VALUE",
+    "band_note": "Hand me the mandate: outcomes I can own from day one.",
+    "mandates": [
+      {
+        "title": "Take an idea from zero to a validated launch",
+        "proof": "Top 100 of ~1,150 ideas in a state programme"
+      },
+      {
+        "title": "Make the hard call: scale it or kill it",
+        "proof": "Shut a pilot when capex broke the unit economics"
+      },
+      {
+        "title": "Turn complex tech into a story that wins rooms",
+        "proof": "Story-led pitches that won national hackathons"
+      },
+      {
+        "title": "Stand up programmes that run at scale",
+        "proof": "10+ institutions, 1,000+ attendee hackathons"
+      }
+    ],
+    "stack_title": "THE STACK",
+    "stack_note": "Tools I build and ship with every week."
+  },
+  "method": {
+    "kicker": "How I work",
+    "title": "How I turn ideas into outcomes",
+    "subtitle": "A stage-gated operating system: every idea earns the next dollar, or gets killed early.",
+    "exhibit": "EXHIBIT 2 · THE IDEA-TO-OUTCOME OPERATING SYSTEM",
+    "exhibit_meta": "5 STAGES · 4 GATES · 1 OUTCOME",
+    "stages": [
+      {
+        "name": "Discover",
+        "question": "Is the pain real?",
+        "output": "Field-research brief",
+        "icon": "network",
+        "color": "secondary"
+      },
+      {
+        "name": "Validate",
+        "question": "Do the numbers work?",
+        "output": "Unit-economics model + MVP",
+        "icon": "growth",
+        "color": "primary"
+      },
+      {
+        "name": "Story",
+        "question": "Will people care and back it?",
+        "output": "Narrative & pitch",
+        "icon": "broadcast",
+        "color": "bloom"
+      },
+      {
+        "name": "Build",
+        "question": "Can it ship reliably?",
+        "output": "AI system with human approval",
+        "icon": "chip",
+        "color": "lavender"
+      },
+      {
+        "name": "Scale",
+        "question": "Can it run without me?",
+        "output": "Team & programme playbook",
+        "icon": "network",
+        "color": "highlight"
+      }
+    ],
+    "gate_go": "GO",
+    "gate_kill": "KILL",
+    "outcome": "OUTCOME",
+    "so_what": "If the numbers say no, I stop early, learn, and run the loop again.",
+    "kill_title": "KILL DISCIPLINE",
+    "kill_line": "A pilot shut down when capex broke the unit economics: a decision, not a failure.",
+    "source": "Source: my ventures, hackathons and programmes."
+  },
+  "wins": {
+    "title": "Won on stage",
+    "subtitle": "Judged by founders, CXOs, government officials and VCs.",
+    "featured": [
+      {
+        "prize": "WORLD RECORD",
+        "result": "Augmented reality",
+        "event": "World Records India, 2024",
+        "detail": "AR storytelling textbook, built in 2 months.",
+        "color": "primary"
+      },
+      {
+        "prize": "₹2,00,000",
+        "result": "Winner · Team lead",
+        "event": "Techathon National 2024",
+        "detail": "1st of 197 teams from 9 states.",
+        "color": "bloom"
+      },
+      {
+        "prize": "$4,000",
+        "result": "Winner · 2 awards",
+        "event": "OpenServ AI Intl. Hackathon",
+        "detail": "Community Choice + Best DeFi Use Case for AssureFi.",
+        "color": "secondary"
+      },
+      {
+        "prize": "₹75,000",
+        "result": "1st Runner-up · Design",
+        "event": "IMAGINE Hackathon, PIWOT'25",
+        "detail": "Top 2% of 15,000+; finale with 100+ CXOs & VCs.",
+        "color": "highlight"
+      },
+      {
+        "prize": "₹25,000",
+        "result": "1st Runner-up",
+        "event": "KnowCode 1.0 Hackathon",
+        "detail": "Top 35 of 1,300+ teams; runner-up in the final.",
+        "color": "lavender"
+      },
+      {
+        "prize": "JUDGE",
+        "result": "Mentor & presentation judge",
+        "event": "YOLO National Hackathon",
+        "detail": "Mentored and judged teams for 23 Ventures.",
+        "color": "primary"
+      }
+    ],
+    "polaroid_caption": "Where the work gets judged.",
+    "polaroid_fallback": {
+      "big": "On stage",
+      "small": "PITCH · BUILD · WIN"
+    },
+    "note": [
+      "Also selected",
+      "ETHGlobal 2026",
+      "1,400+ hackers"
+    ],
+    "more": [
+      "🥇 **Winner**, Futuristic AI Video-Making Competition",
+      "🥇 **Winner**, project competition",
+      "🥈 **1st Runner-up**, Business Competition: climate-risk solution for farmers, built in under 20 hours",
+      "🥉 **3rd**, IIC Shark Tank",
+      "🥉 **3rd**, AI accident-detection project competition",
+      "🏅 **Top 4**, SynapHack 3.0 (800+ participants; MSME & Ministry of Corporate Affairs)",
+      "🏅 **Top 5**, Medecro HealthHack 2024 (MediAR)"
+    ],
+    "also_competed": [
+      "**Finalist**, The Better Hack: top 4% of 750+, judged by Better Capital's founder",
+      "RIFT pan-India Hackathon, plus many online hackathons"
+    ]
+  },
+  "growing": {
+    "kicker": "What I'm growing",
+    "title": "What I'm growing",
+    "subtitle": "Where my work is heading: impact for animals, nature and the planet.",
+    "trunk": "Technology that serves people, animals and the planet.",
+    "roots_label": "ROOTED IN",
+    "roots": [
+      "On-ground research",
+      "Storytelling",
+      "AI systems",
+      "Team leadership"
+    ],
+    "branches": [
+      {
+        "title": "Animals & habitats",
+        "note": "Tech and stories that protect animals and the places they live.",
+        "color": "highlight"
+      },
+      {
+        "title": "Green technology",
+        "note": "AI and products that cut waste and emissions.",
+        "color": "secondary"
+      },
+      {
+        "title": "Biodiversity",
+        "note": "Mapping, monitoring and celebrating flora and fauna.",
+        "color": "hill3"
+      },
+      {
+        "title": "Sustainable development",
+        "note": "Ventures that grow communities without costing the planet.",
+        "color": "lavender"
+      },
+      {
+        "title": "Climate-positive ventures",
+        "note": "Businesses where profit and planet move together.",
+        "color": "bloom"
+      }
+    ],
+    "cta_title": "LET'S GROW IT TOGETHER",
+    "cta": "Open to building with teams in green tech, sustainability and animal welfare."
+  },
+  "ventures": {
+    "title": "Founded, tested, decided",
+    "subtitle": "One world record, one validated, one stopped on purpose.",
+    "items": [
+      {
+        "name": "Tech Avinya",
+        "role": "Co-founder & CXO",
+        "story": "Led product & business for 18 builders. Our AR physics textbook set a world record.",
+        "status": "WORLD RECORD",
+        "color": "primary",
+        "plant": "network"
+      },
+      {
+        "name": "Apna Labour",
+        "role": "Founder",
+        "story": "On-ground research shaped the MVP and GTM; picked in a state innovation programme.",
+        "status": "VALIDATED",
+        "color": "highlight",
+        "plant": "growth"
+      },
+      {
+        "name": "Ever Mushroom",
+        "role": "Founder",
+        "story": "A 3–4 month farming pilot, shut down when capex broke the unit economics.",
+        "status": "STOPPED ON PURPOSE",
+        "color": "bloom",
+        "plant": "pause"
+      }
+    ],
+    "pitched_to": "Pitched to VC partners from Better Capital, She Capital and Pentathlon Ventures."
+  },
+  "builds": {
+    "kicker": "Builds",
+    "title": "Builds & repos",
+    "subtitle": "Every public repo I ship lands here automatically.",
+    "empty_title": "Repos landing here soon",
+    "empty_line": "Push a public repo with a description and it appears here within a day."
+  },
+  "tested": {
+    "kicker": "Pressure-tested",
+    "title": "Tested in the rooms that matter",
+    "subtitle": "Every idea here has faced investors, government, the C-suite and global builders.",
+    "ring_labels": [
+      "DECISION-MAKERS",
+      "EXPERT JUDGES",
+      "OPEN ARENAS"
+    ],
+    "rooms": [
+      {
+        "label": "Investors",
+        "line": "Pitched VC partners from Better Capital, She Capital and Pentathlon Ventures",
+        "ring": 1,
+        "angle": 40,
+        "color": "primary"
+      },
+      {
+        "label": "C-suite",
+        "line": "Judged by CEOs and CXOs; a grand finale before 100+ C-suite leaders",
+        "ring": 2,
+        "angle": 105,
+        "color": "bloom"
+      },
+      {
+        "label": "Global builders",
+        "line": "International AI hackathon: Community Choice and Best DeFi awards",
+        "ring": 3,
+        "angle": 150,
+        "color": "secondary"
+      },
+      {
+        "label": "Government",
+        "line": "Pitched to government officials; selected in a state innovation programme",
+        "ring": 1,
+        "angle": 235,
+        "color": "highlight"
+      },
+      {
+        "label": "Founders",
+        "line": "Founders Fellow and hackathon judge: both sides of the pitch table",
+        "ring": 2,
+        "angle": 290,
+        "color": "lavender"
+      },
+      {
+        "label": "Record books",
+        "line": "World Records India: an AR physics textbook, press-featured",
+        "ring": 3,
+        "angle": 330,
+        "color": "bloom"
+      }
+    ],
+    "note": "Inner ring: the people who decide. Outer ring: the arenas that judge at scale."
+  },
+  "projects": [],
+  "proof_log": [
+    {
+      "when": "2026",
+      "what": "Built a Claude + MCP publishing agent with a human approval gate",
+      "outcome": "Publishing runs end to end; nothing goes live unapproved",
+      "link": ""
+    },
+    {
+      "when": "2026",
+      "what": "Designed an AI-assisted product-video pipeline",
+      "outcome": "36-video catalogue produced, 15 live",
+      "link": ""
+    },
+    {
+      "when": "",
+      "what": "AssureFi: smart-contract risk scoring, liquidity-lock monitoring & sentiment analysis",
+      "outcome": "$4,000 · Community Choice + Best DeFi Use Case (Runner-up)",
+      "link": ""
+    },
+    {
+      "when": "2024",
+      "what": "AR + storytelling physics textbook with an 18-member team",
+      "outcome": "World record (WRI 9609-2024), press-featured",
+      "link": ""
+    }
+  ],
+  "tools": [
+    {
+      "name": "Claude",
+      "logo": "claude"
+    },
+    {
+      "name": "MCP",
+      "logo": "modelcontextprotocol"
+    },
+    {
+      "name": "Google Antigravity",
+      "logo": "google"
+    },
+    {
+      "name": "Buffer",
+      "logo": "buffer"
+    },
+    {
+      "name": "Unity",
+      "logo": "unity"
+    },
+    {
+      "name": "Vuforia",
+      "logo": ""
+    },
+    {
+      "name": "Blender",
+      "logo": "blender"
+    },
+    {
+      "name": "Flutter",
+      "logo": "flutter"
+    }
+  ],
+  "leadership": [
+    "**Founders Fellow, 23 Ventures** (Dec 2025 – Feb 2026): market research, idea validation, business modelling and GTM.",
+    "**Head, Guest Committee**: ran operations and volunteers for 1,000+ attendee hackathons.",
+    "**Campus Ambassador** for two national E-Cells: outreach & sponsorship; Certificate of Appreciation."
+  ],
+  "learning": [
+    "**Aspire Leaders Program '24** (Alumni)",
+    "**McKinsey.org Forward Program**",
+    "**HP, Agile Project Management**",
+    "English, Hindi, Marathi (read, write, speak) · Kannada (spoken)"
+  ],
+  "footer": {
+    "kicker": "SIGNING OFF",
+    "line": "Let's build something people remember.",
+    "badge_text": "3× FOUNDER ✦ 7× HACKATHON WINNER ✦ AI SYSTEMS BUILDER ✦ "
+  },
+  "settings": {
+    "show_email": true,
+    "show_snake": false,
+    "show_profile_views": false,
+    "show_proof_log": false,
+    "auto_repos": true,
+    "repo_topic": "featured",
+    "max_repos": 6,
+    "hide_repos": []
+  },
+  "banned_hashes": [
+    "0aac1f7d2b0a9436df62",
+    "1114c6826958d2a68e23",
+    "24e6654bfd1ab85bebb1",
+    "2c3bbd231bb48aae3fc0",
+    "30ce06089e7b47dfdc49",
+    "33445260df1bc49114ee",
+    "3b57be3ffbe5395ed03c",
+    "4131224ba066fbaeb1f8",
+    "4727010b0ff5d76ebd6b",
+    "53fc9bf62d4c3797a1be",
+    "5d9d6c0ffb016d39e8d1",
+    "776af9401679287d8d33",
+    "80e5c15c529d7bf2412c",
+    "8bfb6d4a70aa7c96820e",
+    "9396f5b313bbb2c56d6a",
+    "987ad257d7c766c77e42",
+    "a070a141dd06ee25f4a6",
+    "a6bb3f20f4e0ce512bf3",
+    "ac1236618ca76c6c32a6",
+    "adba6c0ec8a8d89efb03",
+    "c8295c76abd61a7d3ce7",
+    "c980e9fbc362a221a8bb",
+    "d209bcc17778fd19fd2b",
+    "fb9af66da6e583f2a4b6"
+  ],
+  "theme": {
+    "paper": "#F7F5FF",
+    "paper2": "#EEEAFF",
+    "card": "#FFFFFF",
+    "ink": "#0E1030",
+    "muted": "#575C7E",
+    "rule": "#E4DFF7",
+    "primary": "#6A3DF5",
+    "secondary": "#00A6D6",
+    "highlight": "#FF8A00",
+    "bloom": "#FF2D87",
+    "lavender": "#9B5CFF",
+    "note": "#FFFFFF",
+    "sky": "#EAF6FF",
+    "hill1": "#ECE7FF",
+    "hill2": "#D3CAF4",
+    "hill3": "#00B386",
+    "bark": "#475569"
+  },
+  "buttons": {
+    "linkedin": "Connect on LinkedIn",
+    "proof_of_work": "See proof of work",
+    "email": "Email me",
+    "github": "GitHub"
+  }
+}
